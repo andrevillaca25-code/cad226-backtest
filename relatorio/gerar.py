@@ -354,6 +354,7 @@ a {{ color: #000; text-decoration: none; }}
 <div><p style="font-size:12pt"><b>ATIVIDADE: BACKTEST AVANÇADO E SELEÇÃO DE MODELOS DE IA</b></p>
 <p style="margin-top:5mm;font-size:12pt"><b>Previsões de inteligência artificial melhoram a alocação de carteiras?<br>Backtest trimestral com dez ações de energia elétrica e saneamento da B3</b></p></div>
 <div><p>André Miranda Villaça</p></div>
+<div><p class="link" style="text-align:center"><b>Notebook no Google Colab:</b><br><a href="{COLAB}">{COLAB}</a></p></div>
 <div><p>Belo Horizonte</p><p>Novembro de 2026</p></div>
 </section>
 
