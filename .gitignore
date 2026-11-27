@@ -1,0 +1,5 @@
+.venv/
+.certs/
+__pycache__/
+.ipynb_checkpoints/
+relatorio/_tmp/
