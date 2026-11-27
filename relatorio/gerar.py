@@ -345,6 +345,7 @@ td:first-child, th:first-child {{ text-align: left; white-space: nowrap; }}
 .eq {{ text-indent: 0; text-align: center; margin: 2mm 0 2.5mm; position: relative; }} .eq span {{ position: absolute; right: 0; }}
 .refs p {{ text-indent: 0; text-align: left; line-height: 1.12; margin-bottom: 2mm; font-size: 10.5pt; }}
 a {{ color: #000; text-decoration: none; }}
+.link {{ text-indent: 0; text-align: left; overflow-wrap: anywhere; font-size: 10pt; margin: 1mm 0 2mm; }} .link a {{ color: #1a3d8f; text-decoration: underline; }}
 </style><body>
 
 <section class="capa">
@@ -366,7 +367,8 @@ a {{ color: #000; text-decoration: none; }}
 
 <h1>1 INTRODUÇÃO</h1>
 <p>A otimização de carteiras depende de estimativas do retorno esperado e do risco dos ativos, e os erros dessas estimativas costumam anular os ganhos prometidos pela teoria {cit("MICHAUD, 1998", "DEMIGUEL; GARLAPPI; UPPAL, 2009")}. Este trabalho verifica se previsões de modelos de inteligência artificial (IA) e estimadores de risco alternativos melhoram a alocação em um universo diferente do usado no laboratório da disciplina: as dez ações de energia elétrica e saneamento mais negociadas da B3.</p>
-<p>O <i>pipeline</i> atende aos cinco itens da atividade: universo escolhido por liquidez anterior ao teste; risco estimado por Ledoit-Wolf, EWMA e GARCH; três modelos de IA combinados em um <i>ensemble</i>; rebalanceamento trimestral com custos sobre o <i>turnover</i>; e painel de desempenho com análise crítica. O notebook, executado e reproduzível no Google Colab, está em {REPO}.</p>
+<p>O <i>pipeline</i> atende aos cinco itens da atividade, tratados nas seções 3 a 6. O notebook, já executado, pode ser aberto e rodado no Google Colab pelo link abaixo; o código e os dados estão em <a href="{REPO}">{REPO}</a>.</p>
+<p class="link"><b>Notebook no Google Colab:</b> <a href="{COLAB}">{COLAB}</a></p>
 
 <h1>2 FUNDAMENTAÇÃO TEÓRICA</h1>
 <p>No modelo de Markowitz (1952), a carteira ótima depende do vetor de retornos esperados e da matriz de covariância. Erros nos retornos esperados pesam muito mais que erros nas variâncias e covariâncias {cit("CHOPRA; ZIEMBA, 1993")}, e o otimizador tende a concentrar a carteira justamente nos ativos cujo retorno foi superestimado, o que levou Michaud (1998) a chamá-lo de "maximizador de erros". DeMiguel, Garlappi e Uppal (2009) mostraram que nenhum de catorze modelos de otimização superou de forma consistente a regra ingênua 1/N fora da amostra.</p>
